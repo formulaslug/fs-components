@@ -58,4 +58,15 @@
   (fp_line (start 8.75 -2.15) (end -8.75 -2.15) (layer F.CrtYd) (width 0.05))
   (fp_circle (center -9.25 -1.22) (end -9.15 -1.22) (layer F.SilkS) (width 0.2))
   (fp_circle (center -9.25 -1.22) (end -9.15 -1.22) (layer F.Fab) (width 0.2))
+	(model "../3d_models/F3311A7H121030E200.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )
