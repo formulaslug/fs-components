@@ -26917,7 +26917,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "UCC256612DDBR"
+	(symbol "UCC256613QDDBRQ1"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -26934,7 +26934,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "UCC256612DDBR"
+		(property "Value" "UCC256613QDDBRQ1"
 			(at 3.556 12.446 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27022,7 +27022,7 @@
 				)
 			)
 		)
-		(symbol "UCC256612DDBR_1_1"
+		(symbol "UCC256613QDDBRQ1_1_1"
 			(rectangle
 				(start -7.62 10.16)
 				(end 7.62 -12.7)

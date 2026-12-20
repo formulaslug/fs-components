@@ -23373,7 +23373,7 @@
 				)
 			)
 		)
-		(property "ki_keywords" "isolated isolation dc-dc converter step-down dual"
+		(property "ki_keywords" "isolated dcdc"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
