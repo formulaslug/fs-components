@@ -3246,7 +3246,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Converter_DCDC:Converter_DCDC_XP_POWER_JTDxxxxxxx_THT"
+		(property "Footprint" "formula_slug_footprint_library:AM1G-1215SLPZ"
 			(at 0 -17.526 0)
 			(show_name no)
 			(do_not_autoplace no)

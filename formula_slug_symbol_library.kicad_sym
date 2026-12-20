@@ -3257,7 +3257,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://aimtec.com/site/Aimtec/files/Datasheet/HighResolution/AM1G-LPZ.pdf"
 			(at -0.635 0 0)
 			(show_name no)
 			(do_not_autoplace no)
