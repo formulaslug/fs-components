@@ -9647,60 +9647,6 @@
 					)
 				)
 			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "S"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "S"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "S"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -9711,7 +9657,7 @@
 						)
 					)
 				)
-				(number "5"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -9729,7 +9675,7 @@
 						)
 					)
 				)
-				(number "6"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -27518,7 +27464,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_in line
 				(at 0 -15.24 90)
 				(length 2.54)
 				(name "GNDP"
@@ -27554,7 +27500,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin power_in line
 				(at 0 12.7 270)
 				(length 2.54)
 				(name "VCCP"
@@ -27572,7 +27518,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at 10.16 2.54 180)
 				(length 2.54)
 				(name "HB"
@@ -27590,7 +27536,7 @@
 					)
 				)
 			)
-			(pin power_out line
+			(pin output line
 				(at 10.16 5.08 180)
 				(length 2.54)
 				(name "HO"
@@ -27608,7 +27554,7 @@
 					)
 				)
 			)
-			(pin power_in line
+			(pin passive line
 				(at 10.16 7.62 180)
 				(length 2.54)
 				(name "HS"
